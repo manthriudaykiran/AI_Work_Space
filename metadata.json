@@ -1,0 +1,6 @@
+{
+  "name": "AI Work First",
+  "description": "Practical AI coaching and personalised no-code automation setup by Uday Kiran for Telugu-speaking professionals, beginners, and curious learners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

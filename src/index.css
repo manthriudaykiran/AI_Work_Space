@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-saffron: #E07A2F;
+  --color-saffron-deep: #C5621B;
+  --color-saffron-hover: #AE5414;
+  --color-sage: #A8BFA3;
+  --color-sage-soft: #EBF0E8;
+  --color-sage-deep: #465E42;
+  --color-cream: #F9F5F0;
+  --color-paper: #FFFDF9;
+  --color-stone-warm: #EFE8DE;
+  --color-charcoal: #2E2E2E;
+  --color-charcoal-muted: #595550;
+  --color-hairline: #E4DCD1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 50, "WONK" 0;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-saffron-deep);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-variation-settings: "SOFT" 50, "WONK" 0;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
